@@ -1,4 +1,4 @@
-Creating a Modern UI app from scratch using project and item templates. Before we begin, make sure you have installed the [Modern UI for WPF Templates extension](http://visualstudiogallery.msdn.microsoft.com/7a4362a7-fe5d-4f9d-bc7b-0c0dc272fe31) for Visual Studio 2012 and 2013.
+Creating a MUI app from scratch using project and item templates. Before we begin, make sure you have installed the [Modern UI for WPF Templates extension](http://visualstudiogallery.msdn.microsoft.com/7a4362a7-fe5d-4f9d-bc7b-0c0dc272fe31) for Visual Studio 2012 and 2013.
 * Download and install the VSIX extension from the [Visual Studio gallery](http://visualstudiogallery.msdn.microsoft.com/7a4362a7-fe5d-4f9d-bc7b-0c0dc272fe31)
 
 or
