@@ -1,4 +1,4 @@
-Demonstrating what Modern UI for WPF is all about. The screenshots are taken from the demo application included in the Modern UI for WPF download.
+Demonstrating what Modern UI for WPF is all about. The screenshots are taken from the demo application included in the [MUI release](https://github.com/firstfloorsoftware/mui/releases).
 
 ![](http://firstfloorsoftware.com/media/github/mui/mui.intro.png)
 
