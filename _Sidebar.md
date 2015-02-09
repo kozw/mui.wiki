@@ -14,7 +14,7 @@
 
 **Appearance**
 
-* [Create a customtheme](Create-a-custom-theme)
+* [Create a custom theme](Create-a-custom-theme)
 * [Per monitor DPI Awareness](Per-monitor-DPI-Awareness)
 
 **BBCode**
