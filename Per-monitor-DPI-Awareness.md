@@ -1,7 +1,7 @@
 Per-monitor DPI awareness, introduced in Windows 8.1, enables an application to scale its window appropriately for the screen it is rendered on. With multiple monitors having different DPI settings, the operation system signals a window when it is dragged to a screen that has a different DPI than the screen it is moving from.
 
 ### Support
-Prior to Windows 8.1, per-monitor DPI awereness didn't exist, the operation system provided a single system DPI, which WPF automatically supports.
+Prior to Windows 8.1, per-monitor DPI awareness didn't exist, the operation system provided a single system DPI, which WPF automatically supports.
 
 As of release 1.0.6, MUI automatically enables per-monitor DPI awareness when supported by the host OS. The new base class DpiAwareWindow implements all the necessary functionality for scaling to the current monitor DPI settings. Both ModernWindow and ModernDialog derive from DpiAwareWindow.
 
