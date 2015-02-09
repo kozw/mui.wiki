@@ -30,6 +30,6 @@ That is only one single line of BBCode! A single string value fully describes th
 What if you want to add a hyperlink to your page that navigates to an external url? You can't simply solve this in XAML alone, you need to either implement an ICommand and assign it to your Hyperlink instance, or you need to add code in the code-behind file (assuming you are not building a XBAP app). With ILinkNavigator, link navigation becomes super easy in a BBCodeBlock. The following snippet is all that is required to show a link that opens a uri in the default browser with a BBCodeBlock.
 
 <mui:BBCodeBlock BBCode="[url=http://www.google.com]go to google[/url]" />
-There is a tutorial (Link navigation with BBCodeBlock) with detailed information on internal and external page navigation and command execution.
+There is a [tutorial](BBCodeBlock-navigation-features) with detailed information on internal and external page navigation and command execution.
 
 And don't worry about performance, BBCodeBlock is fast. The included BBCodeParser is efficient, BBCode blocks are parsed in (fractions of) milliseconds.
