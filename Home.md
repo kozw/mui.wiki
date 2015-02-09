@@ -1,1 +1,2 @@
-Welcome to the mui wiki!
+Welcome to MUI, a set of controls and styles converting your WPF application into a great looking Modern UI app. 
+
