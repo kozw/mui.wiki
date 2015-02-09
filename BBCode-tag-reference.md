@@ -11,7 +11,7 @@ Set foreground color where {value} is a valid XAML color string
 ###[size={value}]
 Sets the font size measured in pixels
 ###[url={link}]
-Renders a navigable hyperlink for the enclosed text. See also Link navigation with BBCodeBlock
+Renders a navigable hyperlink for the enclosed text. See also [BBCodeBlock navigation features](BBCodeBlock-navigation-features)
 
 ###Notes
 * Every opening tag must be followed by a closing tag.
