@@ -2,6 +2,7 @@ Welcome to the MUI wiki. You have come to the right place to learn how to conver
 
 **Getting started**
 
+* [Screenshots](Screenshots)
 * [Getting started](Getting-started)
 * [Getting started without templates](Getting-started-without-templates)
 * [Predefined page layout](Predefined-page-layouts)
@@ -23,3 +24,4 @@ Welcome to the MUI wiki. You have come to the right place to learn how to conver
 * [BBCodeBlock](BBCodeBlock)
 * [BBCode tag reference](BBCode-tag-reference)
 * [BBCodeBlock navigation features](BBCodeBlock-navigation-features)
+
