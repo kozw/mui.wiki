@@ -1,5 +1,6 @@
 **Getting started**
 
+* [Screenshots](Screenshots)
 * [Getting started](Getting-started)
 * [Getting started without templates](Getting-started-without-templates)
 * [Predefined page layout](Predefined-page-layouts)
