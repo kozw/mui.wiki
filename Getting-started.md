@@ -8,7 +8,7 @@ or
 * Select **Modern UI for WPF Templates** and click **Download** to download and install.
 
 ### 1) Create app
-Create a new project in Visual Studio and select the new **Modern UI WPF Navigation Application** template in Visual C# > Windows.
+Create a new project in Visual Studio and select the new **Modern UI WPF Navigation Application** template in Visual C# > Windows Desktop.
 
 The application template includes a MainWindow with two pages; Home.xaml and Settings.xaml. The settings page provides some theme configuration options. Pages are typically stored in the Pages project folder. 
 
