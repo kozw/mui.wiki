@@ -26,7 +26,7 @@ Add a new basic layout page by right-clicking the **Pages** folder and select **
 Reference the new page in the main menu. Open **MainWindow.xaml** and locate the **mui:ModernWindow.MenuLinkGroups** element defining the main menu. Add a new Link to the LinkGroup named 'welcome' as is shown below;
 
 ```xml
-<mui:ModernWindow.MenuLinkGroups>
+<mui:ModernWindow.LinkGroups>
   <mui:LinkGroup DisplayName="welcome">
     <mui:LinkGroup.Links>
       <mui:Link DisplayName="home" Source="/Pages/Home.xaml" />
@@ -34,7 +34,7 @@ Reference the new page in the main menu. Open **MainWindow.xaml** and locate the
     </mui:LinkGroup.Links>
   </mui:LinkGroup>
   ...
-</mui:ModernWindow.MenuLinkGroups>
+</mui:ModernWindow.LinkGroups>
 ```
 
 ### 5) Run
