@@ -56,5 +56,5 @@ Not sure why this is the case, but to solve this you need to move your custom MU
    </ResourceDictionary.MergedDictionaries>
   </ResourceDictionary>
  </Window.Resources>
-
+```
 And then it works. So in short; deriving from implicit MUI styles? Make sure your styles are defined in local resources dictionaries, or in a separate dictionary, referenced in App.xaml.
