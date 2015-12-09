@@ -20,7 +20,7 @@ Open **MainWindow.xaml.cs**, add the ModernUI using clause and replace the Windo
 using FirstFloor.ModernUI.Windows.Controls;
 public partial class MainWindow : ModernWindow {  ..  }
 ```
-If your using Visual Basic;
+If you're using Visual Basic;
 ```VB.net
 Imports FirstFloor.ModernUI.Windows.Controls
 Partial Public Class MainWindow
