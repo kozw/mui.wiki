@@ -2,7 +2,7 @@ The title bar of a ModernWindow includes an area for a custom window logo.
 
 ![](http://firstfloorsoftware.com/media/github/mui/Logo.Empty.png)
 
-A window logo is set by specifying the ModernWindow.LogoData property. The LogoData property is of type Geometry and supports the Path.Data [mini-language](http://msdn.microsoft.com/en-us/library/ms752293.aspx). The Path shape that renders the logo has a fixed size of 24x24 pixels. Any path data will be stretched to this size.
+A window logo is set by specifying the ModernWindow.LogoData property. The LogoData property is of type Geometry and supports the Path.Data [mini-language](https://msdn.microsoft.com/en-us/library/cc189041(v=vs.95).aspx#abouthisdocument). The Path shape that renders the logo has a fixed size of 24x24 pixels. Any path data will be stretched to this size.
 
 The following code snippet defines a smiley logo. The path data has been taken from the [Modern UI Icons project](http://modernuiicons.com/), a great icon resource for Modern UI styled apps.
 ```xml
