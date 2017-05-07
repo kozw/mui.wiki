@@ -19,6 +19,7 @@ Welcome to the MUI wiki. You have come to the right place to learn how to conver
 
 * [Create a custom theme](Create-a-custom-theme)
 * [Per monitor DPI Awareness](Per-monitor-DPI-Awareness)
+* [Theme resource reference](Theme-resource-reference)
 
 **BBCode**
 * [BBCodeBlock](BBCodeBlock)
