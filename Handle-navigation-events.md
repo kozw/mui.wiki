@@ -37,9 +37,8 @@ public class MyContent : UserControl, IContent
   public void OnNavigatingFrom(NavigatingCancelEventArgs e)
   {
     // ask user if navigating away is ok
-    if (false == ModernDialog.ShowMessage("Navigate away?, "navigate",   
-      System.Windows.MessageBoxButton.YesNo)) {
-                e.Cancel = true;
+    if (ModernDialog.ShowMessage("Navigate away?", "navigate", MessageBoxButton.YesNo) == MessageBoxResult.No) {
+      e.Cancel = true;
     }
   }
 }
