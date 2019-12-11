@@ -1,7 +1,7 @@
 Creating a MUI app manually from scratch. For a step-by-step tutorial on creating a MUI app using Visual Studio project and item templates see [Getting started](getting-started)
 
 ### 1) Create project
-* Get the latest MUI release and unzip its contents to disk or install the [ModernUI.WPF](http://nuget.org/packages/ModernUI.WPF/) package using NuGet.
+* Get the latest MUI release and unzip its contents to disk or install the [ModernUI.WPFCore](http://nuget.org/packages/ModernUI.WPFCore/) package using NuGet.
 * Open Visual Studio and create a new WPF Application project.
 * Add an assembly reference to **FirstFloor.ModernUI.dll** (for WPF4 projects you need to add an additional reference to **Microsoft.Windows.Shell.dll**).
 
